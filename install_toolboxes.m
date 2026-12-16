@@ -6,10 +6,10 @@
 % Required toolboxes and where they are used:
 %   - Deep Learning Toolbox                  -> trainNetwork, bilstmLayer,
 %                                               sequenceInputLayer, classify,
-%                                               trainingOptions (LSTMN_*.m)
+%                                               trainingOptions (testLSTMN.m)
 %   - Signal Processing Toolbox              -> lowpass (preproc_main.m)
 %   - Statistics and Machine Learning Toolbox-> zscore (PupilAnalyzer.m)
-%   - Bioinformatics Toolbox                 -> crossvalind (LSTMN_training.m)
+%   - Bioinformatics Toolbox                 -> crossvalind (trainLSTMN.m)
 %
 % Notes
 %   - MathWorks toolboxes are normally installed through the Add-On Explorer
