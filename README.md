@@ -6,7 +6,7 @@ The approach is inspired by the [Classify ECG Signals Using Long Short-Term Memo
 
 Pupillometric data have been recorded during approx. 6.30 min resting-state functional neuroimaging scans in a cohort of transdiagnostic psychiatric patients and healthy controls ([Brückl et al., 2020](https://link.springer.com/article/10.1186/s12888-020-02541-z)).
 
-This analysis aims to validate the previous training/testing results obtained from using a Long Short-Term Memory Network (LSTMN) for the prediction of MS. The input is the pupillometric time series, where an MS is defined as a time period of 10 s, 5 s, 3 s or 1 s during which pupil size is equal to 0.
+This analysis aims to validate the previous training/testing results obtained from using a Long Short-Term Memory Network (LSTMN) for the prediction of MS. The input is the pupillometric time series, where an MS is defined as a time period of 10 s, 5 s, 3 s or 1 s during which pupil size is very small or equal to 0.
 
 Moreover, the performance of this architecture in the prediction of MS will be tested and compared between two preprocessing strategies: either with a minimal preprocessing approach or on the filtered timeseries.
 
