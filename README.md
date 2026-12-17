@@ -13,8 +13,11 @@ Moreover, the performance of this architecture in the prediction of MS will be t
 ## More Information
 
 Current manteiner: Dr. Mira Erhart
+
 Authors: Iraïs Garcés de Marcilla Lappin & Dr. Mira Erhart
+
 Last update: 14.12.2026
+
 Note: This project is under current development. Scripts and functions will be changed and optimized constantly.
 Data availability: The data is not publicly available. 
 
